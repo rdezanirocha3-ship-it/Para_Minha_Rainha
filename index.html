@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Minha Rainha 👑🐼</title>
+    
+    <link rel="stylesheet" href="./css/style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    
+    <!-- Link para carregar os ícones das redes sociais (Font Awesome) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+
+    <div class="panda-decor left">🐾</div>
+    <div class="panda-decor right">🎋</div>
+
+    <header>
+        <div class="logo">
+            <span class="panda-emoji">🐼</span>
+            <span class="logo-text">Para a Minha <span class="highlight">Rainha</span></span>
+        </div>
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#galeria">Momentos</a>
+            <a href="#mensagem">Carinho</a>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-container">
+            <div class="hero-badge">
+                <span class="heart-icon">💖</span> Feito com todo o meu amor
+            </div>
+            <h1>Você é a Melhor Mãe do Mundo!</h1>
+            <p>Um espaço decorado com muita fofura de panda e carinho, feito especialmente para celebrar a rainha da minha vida.</p>
+            <div class="hero-buttons">
+                <a href="#galeria" class="btn btn-primary">Ver Nossos Momentos ✨</a>
+                <a href="javascript:void(0)" onclick="toggleChat()" class="btn btn-secondary">Conversar com o Panda 💬</a>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V0C26.9,8.75,57.05,18.3,90.47,26.85,182.25,50.32,263.39,64.21,321.39,56.44" class="shape-fill"></path>
+            </svg>
+        </div>
+    </section>
+
+    <section id="galeria" class="gallery-section">
+        <div class="section-header">
+            <div class="panda-ears-icon">🐼</div>
+            <h2>Galeria de Momentos Especiais</h2>
+            <div class="divider"></div>
+            <p>Oito registros cheios de sorrisos, abraços e memórias inesquecíveis da minha Rainha.</p>
+            <p style="font-size: 0.95em; color: #ff8fa3; font-weight: bold; margin-top: 10px; animation: pulse 1.5s infinite;">
+                ✨ Clique nas fotos para ver uma surpresa fofa! 👇
+            </p>
+        </div>
+        
+        <div class="gallery-grid">
+            <!-- Card 1 -->
+            <div class="gallery-card" onclick="openModal('./img/Rainha_(1).jpg', 'Seu sorriso ilumina tudo ao redor! ✨🐼')">
+                <div class="img-wrapper">
+                    <img src="./img/Rainha_(1).jpg" alt="Minha Rainha 1">
+                    <div class="card-tag">👑 Minha Rainha</div>
+                </div>
+                <div class="card-info">
+                    <h3>Te amo infinito!</h3>
+                    <p>O sorriso mais lindo e acolhedor do universo.</p>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="gallery-card" onclick="openModal('./img/Rainha_(2).jpg', 'A maior sorte do mundo é ter você! 💖')">
+                <div class="img-wrapper">
+                    <img src="./img/Rainha_(2).jpg" alt="Minha Rainha 2">
+                    <div class="card-tag">💖 Amor Eterno</div>
+                </div>
+                <div class="card-info">
+                    <h3>Sempre Juntos</h3>
+                    <p>A força que me move todos os dias.</p>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="gallery-card" onclick="openModal('./img/Rainha_(3).jpg', 'Nenhum lugar no mundo é melhor que o seu abraço. 🤗🎋')">
+                <div class="img-wrapper">
+                    <img src="./img/Rainha_(3).jpg" alt="Minha Rainha 3">
+                    <div class="card-tag">✨ Brilho Único</div>
+                </div>
+                <div class="card-info">
+                    <h3>Melhor Abraço</h3>
+                    <p>Onde o mundo inteiro faz perfeito sentido.</p>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="gallery-card" onclick="openModal('./img/Rainha_(4).jpg', 'Você é a flor mais bela do meu jardim! 🌸👑')">
+                <div class="img-wrapper">
+                    <img src="./img/Rainha_(4).jpg" alt="Minha Rainha 4">
+                    <div class="card-tag">🌸 Flor do Dia</div>
+                </div>
+                <div class="card-info">
+                    <h3>Doce Presença</h3>
+                    <p>O carinho que cura qualquer dia difícil.</p>
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="gallery-card" onclick="openModal('./img/Rainha_(5).jpg', 'Quero ser como você quando eu crescer! 🌟')">
+                <div class="img-wrapper">
+                    <img src="./img/Rainha_(5).jpg" alt="Minha Rainha 5">
+                    <div class="card-tag">🌟 Inspiração</div>
+                </div>
+                <div class="card-info">
+                    <h3>Exemplo de Vida</h3>
+                    <p>Guiando meus passos com paciência e amor.</p>
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="gallery-card" onclick="openModal('./img/Rainha_(6).jpg', 'Sua alegria é a minha alegria! 😊💕')">
+                <div class="img-wrapper">
+                    <img src="./img/Rainha_(6).jpg" alt="Minha Rainha 6">
+                    <div class="card-tag">🍃 Paz e Luz</div>
+                </div>
+                <div class="card-info">
+                    <h3>Sua Felicidade</h3>
+                    <p>Ver você sorrir é a minha maior alegria.</p>
+                </div>
+            </div>
+
+            <!-- Card 7 -->
+            <div class="gallery-card" onclick="openModal('./img/Rainha_(7).jpg', 'Obrigado por ser minha melhor amiga! 🎁🐾')">
+                <div class="img-wrapper">
+                    <img src="./img/Rainha_(7).jpg" alt="Minha Rainha 7">
+                    <div class="card-tag">🎁 Presente de Deus</div>
+                </div>
+                <div class="card-info">
+                    <h3>Obrigado por Tudo</h3>
+                    <p>A melhor conselheira e melhor amiga.</p>
+                </div>
+            </div>
+
+            <!-- Card 8 -->
+            <div class="gallery-card" onclick="openModal('./img/Rainha_(8).jpg', 'Você está guardadinha no meu coração, para sempre! ❤️🐼')">
+                <div class="img-wrapper">
+                    <img src="./img/Rainha_(8).jpg" alt="Minha Rainha 8">
+                    <div class="card-tag">🌹 Minha Flor</div>
+                </div>
+                <div class="card-info">
+                    <h3>Para Sempre</h3>
+                    <p>Guardada no fundo do meu coração.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="mensagem" class="message-section">
+        <div class="message-container">
+            <div class="panda-stamp">
+                <div class="panda-face">
+                    <div class="ear left-ear"></div>
+                    <div class="ear right-ear"></div>
+                    <div class="face-base">
+                        <div class="eye left-eye"><div class="pupil"></div></div>
+                        <div class="eye right-eye"><div class="pupil"></div></div>
+                        <div class="nose"></div>
+                    </div>
+                </div>
+            </div>
+            <h2>Uma Mensagem do Coração 💚</h2>
+            <p class="quote">"Mãe, seu colo tem o abraço mais quentinho do mundo e o seu sorriso cura qualquer dia difícil. Você é, sem dúvidas, a melhor mãe de todo o universo! ❤️"</p>
+        </div>
+    </section>
+
+    <div class="chat-widget" id="chatWidget">
+        <div class="chat-icon" onclick="toggleChat()" title="Abrir Chat do Panda">
+            <span class="icon-inner">🐼</span>
+            <span class="notification-dot"></span>
+        </div>
+        <div class="chat-box" id="chatBox">
+            <div class="chat-header">
+                <div class="chat-header-user">
+                    <div class="avatar">🐼</div>
+                    <div class="user-status">
+                        <h4>Correio da Rainha</h4>
+                        <span class="status-online">Online e comendo bambu</span>
+                    </div>
+                </div>
+                <button class="close-btn" onclick="toggleChat()">✕</button>
+            </div>
+            <div class="chat-content" id="chatContent">
+                <p class="bot-msg">Olá, minha Rainha! 👑 Digite uma mensagem aqui abaixo para eu te dar um abraço de urso bem fofinho! ❤️</p>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" id="userInput" placeholder="Escreva um 'oi' para o panda...">
+                <button class="send-btn" onclick="sendMessage()">
+                    <svg viewBox="0 0 24 24" width="20" height="20">
+                        <path fill="currentColor" d="M2,21L23,12L2,3V10L17,12L2,14V21Z" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Rodapé Corrigido, Elegante e Fofo -->
+    <footer>
+        <div class="footer-content">
+            <p class="footer-message">Feito com todo o amor que cabe no coração! ❤️</p>
+
+        </div>
+    </footer>
+
+    <!-- Telinha de Surpresa (Modal) que aparece ao clicar nas fotos -->
+    <div id="photoModal" class="modal-container" onclick="closeModal()">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <button class="modal-close" onclick="closeModal()">✕</button>
+            <img id="modalImg" src="" alt="Foto Ampliada">
+            <div id="modalText" class="modal-text">Frase Fofa Aqui</div>
+        </div>
+    </div>
+
+    <script src="./js/script.js"></script>
+</body>
+</html>
